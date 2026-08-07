@@ -1,0 +1,10 @@
+node_modules
+media-src
+dist
+.git
+.vercel
+.vercel-data
+.vercel-config
+.vercel-cache
+vercel-login.log
+vercel-login.err.log
