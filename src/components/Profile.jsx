@@ -93,7 +93,7 @@ export default function Profile() {
         <Reveal className="experience" delay={120}>
           <div className="experience__heading">
             <span>工作经历</span>
-            <small>TRACK · 2017 — 2024 · 9 年设计实战</small>
+            <small>TRACK · 2017 — 至今 · 持续设计实战</small>
           </div>
           <div className="experience__layout">
             <div className="timeline">
