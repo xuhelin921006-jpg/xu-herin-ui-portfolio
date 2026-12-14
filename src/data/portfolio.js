@@ -46,6 +46,15 @@ export const profile = {
 
 export const experiences = [
   {
+    period: '2024.08 — 至今',
+    company: '独立设计师',
+    role: 'UI 设计师',
+    points: [
+      '独立承接政务、制造业等行业的数据可视化大屏与 B 端系统设计，覆盖需求沟通至交付验收全流程，按期验收率 100%',
+      '搭建 Figma + Codex AI 提效工作流，方案初稿产出效率提升约 90%，缩短前期沟通与定稿周期',
+    ],
+  },
+  {
     period: '2021.05 — 2024.07',
     company: '上海思亮信息技术股份有限公司',
     role: 'UI 设计师',
