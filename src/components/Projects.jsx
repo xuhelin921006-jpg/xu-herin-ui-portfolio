@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { projects } from '../data/portfolio';
 import BorderGlow from './BorderGlow';
 import { ChargingMockup } from './Mockups';
@@ -43,6 +44,33 @@ const visuals = {
 };
 
 export default function Projects() {
+  useEffect(() => {
+    const videos = Array.from(document.querySelectorAll('.project-visual-video'));
+    if (!videos.length) return undefined;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const video = entry.target;
+          if (entry.isIntersecting) {
+            video.muted = true;
+            video.play().catch(() => {});
+          } else {
+            video.pause();
+          }
+        });
+      },
+      { rootMargin: '160px 0px', threshold: 0.01 },
+    );
+
+    videos.forEach((video) => {
+      video.muted = true;
+      observer.observe(video);
+    });
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section id="projects" className="section projects">
       <div className="shell">
