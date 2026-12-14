@@ -2960,3 +2960,8 @@ html,
 body {
   overflow-x: hidden;
 }
+
+.avatar__photo {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
